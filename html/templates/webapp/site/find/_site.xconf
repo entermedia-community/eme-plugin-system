@@ -7,4 +7,7 @@
   <property name="themeid">theme</property>
 
   <property name="fallbackdirectory">/finder/find</property>
+
+  <!-- CORS for cross-origin API clients (e.g. the Flutter app); mirrors /site/mediadb -->
+  <path-action name="Admin.allowCorsHeaders" alltypes="true" />
 </page>
